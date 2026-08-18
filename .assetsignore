@@ -1,0 +1,8 @@
+wrangler.jsonc
+package.json
+.assetsignore
+README.md
+**/node_modules
+**/.wrangler
+*/.log
+**/.git
